@@ -49,7 +49,7 @@ My approach combines practical engineering, security-by-design principles, and r
 - Cybersecurity MOOC — ANSSI (2022)
 
 **Education**
-- Cybersecurity & Networking Engineering — RNCP Level 7, Paris Ynov Campus (2024)
+- Cybersecurity & Networking Engineering 
 
 ## Selected experience
 
