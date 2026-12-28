@@ -1,0 +1,54 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="280" viewBox="0 0 1000 280" fill="none">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" stroke="#202522" stroke-width="0.7"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1000" y2="280" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#111613"/>
+      <stop offset="1" stop-color="#080A09"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="280" rx="8" fill="url(#fade)"/>
+  <rect width="1000" height="280" rx="8" fill="url(#grid)"/>
+  <rect x="24" y="24" width="952" height="232" rx="4" stroke="#303A33"/>
+
+  <path d="M48 54H952" stroke="#303A33"/>
+  <circle cx="54" cy="40" r="3" fill="#6F9B7A"/>
+  <text x="68" y="44" fill="#78847B" font-family="monospace" font-size="10" letter-spacing="2">MATHESTINY / SYSTEM PROFILE</text>
+  <text x="950" y="44" text-anchor="end" fill="#78847B" font-family="monospace" font-size="10" letter-spacing="2">01 — 04</text>
+
+  <text x="58" y="112" fill="#E5EAE5" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="600" letter-spacing="-1">Infrastructure</text>
+  <text x="58" y="154" fill="#E5EAE5" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="600" letter-spacing="-1">Security Engineer</text>
+  <rect x="58" y="177" width="30" height="2" fill="#83A98B"/>
+  <text x="58" y="207" fill="#89958B" font-family="monospace" font-size="12" letter-spacing="1.5">NETWORKS  /  SYSTEMS  /  DEFENSE</text>
+
+  <g stroke="#52675A" stroke-width="1.2">
+    <path d="M690 105H790V75H870"/>
+    <path d="M690 105V175H790V205H870"/>
+    <path d="M790 75V205"/>
+    <path d="M790 140H870"/>
+  </g>
+  <g fill="#111A14" stroke="#83A98B" stroke-width="1.2">
+    <rect x="660" y="91" width="30" height="28" rx="3"/>
+    <rect x="870" y="61" width="46" height="28" rx="3"/>
+    <rect x="870" y="126" width="46" height="28" rx="3"/>
+    <rect x="870" y="191" width="46" height="28" rx="3"/>
+  </g>
+  <g fill="#83A98B">
+    <circle cx="675" cy="105" r="3"/>
+    <circle cx="790" cy="75" r="3"/>
+    <circle cx="790" cy="140" r="3"/>
+    <circle cx="790" cy="205" r="3"/>
+  </g>
+  <g fill="#AAB6AC" font-family="monospace" font-size="9" text-anchor="middle">
+    <text x="893" y="78">NET</text>
+    <text x="893" y="143">SYS</text>
+    <text x="893" y="208">SEC</text>
+  </g>
+
+  <path d="M48 232H952" stroke="#303A33"/>
+  <text x="58" y="247" fill="#66736A" font-family="monospace" font-size="9" letter-spacing="1.5">ASTANA, KZ</text>
+  <text x="950" y="247" text-anchor="end" fill="#66736A" font-family="monospace" font-size="9" letter-spacing="1.5">EST. / 2026</text>
+</svg>
