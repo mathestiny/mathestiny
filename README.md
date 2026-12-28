@@ -40,13 +40,13 @@ My approach combines practical engineering, security-by-design principles, and r
 ## Certifications & training
 
 **Certifications**
-- Cisco CCNA 200-301 — Certified (2026)
-- Fortinet NSE 1, 2 & 3 — Completed (2026)
-- Microsoft Azure Fundamentals (AZ-900) — In progress
+- Cisco CCNA 200-301 - Certified (2026)
+- Fortinet NSE 1, 2 & 3 - Completed (2026)
+- Microsoft Azure Fundamentals (AZ-900) - In progress
 
 **Security Training**
-- EBIOS Risk Manager — ANSSI MOOC (2025)
-- Cybersecurity MOOC — ANSSI (2022)
+- EBIOS Risk Manager - ANSSI MOOC (2025)
+- Cybersecurity MOOC - ANSSI (2022)
 
 **Education**
 - Cybersecurity & Networking Engineering 
