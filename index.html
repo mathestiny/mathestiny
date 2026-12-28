@@ -45,14 +45,14 @@ section{padding:88px 0;border-bottom:1px solid var(--line)}.section-head{display
 (function(){
   var languages = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ""];
   var prefersFrench = languages.some(function(language){ return /^fr(?:-|$)/i.test(language); });
-  if (prefersFrench && !/^\/mathestiny\/fr(?:\/|$)/.test(location.pathname)) {
-    location.replace("/mathestiny/fr/");
+  if (prefersFrench && !/^\/fr(?:\/|$)/.test(location.pathname)) {
+    location.replace("/fr/");
   }
 })();
 </script>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#top"><img class="brand-icon" src="/mathestiny/assets/mathestiny.jpg" alt="Mathestiny logo"><span>mathestiny</span></a><button class="menu" id="menu" aria-expanded="false" aria-controls="links">MENU +</button><nav class="links" id="links" aria-label="Main navigation"><a href="#expertise">EXPERTISE</a><a href="#stack">TECH STACK</a><a href="#experience">EXPERIENCE</a><a href="#projects">PROJECTS</a><a href="#credentials">CREDENTIALS</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#top"><img class="brand-icon" src="/assets/mathestiny.jpg" alt="Mathestiny logo"><span>mathestiny</span></a><button class="menu" id="menu" aria-expanded="false" aria-controls="links">MENU +</button><nav class="links" id="links" aria-label="Main navigation"><a href="#expertise">EXPERTISE</a><a href="#stack">TECH STACK</a><a href="#experience">EXPERIENCE</a><a href="#projects">PROJECTS</a><a href="#credentials">CREDENTIALS</a></nav></div></header>
 <main id="top">
 <section class="hero"><div class="wrap hero-grid"><div class="reveal visible"><div class="eyebrow">Cybersecurity / Infrastructure / Automation</div><h1>Engineering secure<br><span>digital foundations.</span></h1><p class="lead">Cybersecurity and infrastructure engineer focused on network security, systems engineering, identity management, and automation. From architecture and deployment to hardening, monitoring, troubleshooting, and recovery.</p><div class="actions"><a class="btn primary" href="#projects">Explore selected work <span>↘</span></a><a class="btn" href="https://github.com/mathestiny" target="_blank" rel="noopener noreferrer">GitHub profile ↗</a></div><div class="availability"><i class="pulse"></i> NETWORKS · SYSTEMS · SECURITY · AUTOMATION</div></div>
 <div class="visual reveal delay-2" aria-label="Animated network topology illustration"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="core">SECURE<br>BY DESIGN</div><div class="node n1">NETWORK / EDGE</div><div class="node n2">IDENTITY / IAM</div><div class="node n3">SYSTEMS / CORE</div><div class="node n4">AUTOMATION / OPS</div><div class="terminal"><div class="terminal-head">● ● ● &nbsp; topology.status</div><div class="terminal-body"><div><b>root@mathestiny:~$</b> map --systems</div><div>routing .......... <b>defined</b></div><div>access-control ... <b>enforced</b></div><div>observability .... <b>enabled</b></div></div></div></div></div></section>
