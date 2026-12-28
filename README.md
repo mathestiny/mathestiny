@@ -3,13 +3,7 @@
   <img src="assets/banner.png" width="100%" alt="La Défense 92i - monochrome skyline" />
 </div>
 
-<br/>
 
-<div align="center">
-  <img src="assets/terminal.svg" width="100%" alt="c'est moi wsh - mathestiny" />
-</div>
-
-<br/>
 
 <div align="center">
   <sub>CYBERSECURITY · INFRASTRUCTURE · AUTOMATION</sub>
@@ -94,7 +88,13 @@ Focused on infrastructure and network security, identity protection, security op
 - Python automation for Active Directory account management and SCIM synchronization
 
 ---
+<br/>
 
+<div align="center">
+  <img src="assets/terminal.svg" width="100%" alt="c'est moi wsh - mathestiny" />
+</div>
+
+<br/>
 
 <div align="center">
   <sub>PARIS · FR -
