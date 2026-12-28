@@ -44,14 +44,17 @@ Focused on infrastructure and network security, identity protection, security op
 
 ## Certifications & training
 
-- **2026** - CCNA 200-301
-- **2026** - Microsoft Azure Fundamentals (AZ-900), in progress
-- **2026** - Fortinet NSE 1, 2 and 3
-- **2025** - MOOC EBIOS Risk Manager
-- **2022** - MOOC ANSSI
-- **2024** - Cybersecurity & Networking Engineering 
+**Certifications**
+- Cisco CCNA 200-301 — Certified (2026)
+- Fortinet NSE 1, 2 & 3 — Completed (2026)
+- Microsoft Azure Fundamentals (AZ-900) — In progress
 
+**Security Training**
+- EBIOS Risk Manager — ANSSI MOOC (2025)
+- Cybersecurity MOOC — ANSSI (2022)
 
+**Education**
+- Cybersecurity & Networking Engineering — RNCP Level 7, Paris Ynov Campus (2024)
 
 ## Selected experience
 
