@@ -6,17 +6,18 @@
 
 
 <div align="center">
-  <sub>CYBERSECURITY · INFRASTRUCTURE · AUTOMATION</sub>
+  <sub>CYBERSECURITY  · NETWORKING · INFRASTRUCTURE · AUTOMATION</sub>
 </div>
 
 ---
 
 ## Profile
 
-Cybersecurity engineer with 5 years of experience designing, securing and operating IT environments.
+I design, secure, and operate IT infrastructure, with a focus on network security, systems engineering, identity management, and automation.
 
-Focused on infrastructure and network security, identity protection, security operations and incident response.
+With 5 years of experience, I work across infrastructure and cybersecurity projects, from network architecture and security hardening to monitoring, incident response, and operational automation.
 
+My approach combines practical engineering, security-by-design principles, and reliable infrastructure operations.
 ## Areas of expertise
 
 - **Infrastructure & Network Security** - Secure architecture, firewalls, network segmentation, reverse proxies and infrastructure upgrades.
