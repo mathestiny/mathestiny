@@ -126,12 +126,12 @@ if(terminal){
     const prompt=document.createElement("span");prompt.className="term-prompt";prompt.textContent="operator@mathestiny:~$ ";row.appendChild(prompt);
     const command=document.createElement("span");command.className="term-command";row.appendChild(command);
     for(let i=0;i<item.cmd.length;i++){if(stopped)return;command.textContent+=item.cmd[i];await sleep(31);}
-    await sleep(220);
-    for(const output of item.out){const out=document.createElement("div");out.className="term-line term-output";out.innerHTML=output;terminal.appendChild(out);await sleep(250);}
-    await sleep(420);
+    await sleep(900);
+    for(const output of item.out){const out=document.createElement("div");out.className="term-line term-output";out.innerHTML=output;terminal.appendChild(out);await sleep(1400);}
+    await sleep(1100);
    }
    const done=document.createElement("div");done.className="term-line term-warning";done.textContent="> visual simulation complete. restarting sequence...";terminal.appendChild(done);
-   await sleep(1800);
+   await sleep(6500);
   }
  }
  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)");
